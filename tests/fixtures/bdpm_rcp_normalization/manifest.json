@@ -1,0 +1,18 @@
+[
+  {
+    "cis": "60065390",
+    "raw_sha256": "4e9c5052a69b466dc32ccb6268b4dacf15ffac9538fed4bf9fd8d7966a17ca5a"
+  },
+  {
+    "cis": "60119048",
+    "raw_sha256": "3574f34739dd4a25163132e44b1a867c0e5b06247a8fc26798af90fa4375efde"
+  },
+  {
+    "cis": "60122628",
+    "raw_sha256": "288fd253fe432a7c541c71c79aeb6aedbd74e23dcd6bdfc027268d0e4eb12229"
+  },
+  {
+    "cis": "60195398",
+    "raw_sha256": "61e59cad00a1c5690e04c4a442f425094ba2f493afecc5267b88237264cc47cf"
+  }
+]

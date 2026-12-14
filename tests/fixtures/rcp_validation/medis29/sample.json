@@ -1,0 +1,44 @@
+{
+  "documents": [
+    {
+      "name": "tevagrastim",
+      "raw_sha256": "03dbdc72c76be3e7e7bffb4e8f78c8d98c26a59244b4bf7469e80ae27e9302bd",
+      "pages": 70
+    },
+    {
+      "name": "trisenox",
+      "raw_sha256": "c0ff70690376554e57be990389b7540373e63f140ef9fd67c484b026935c1d4e",
+      "pages": 43
+    },
+    {
+      "name": "tremfya",
+      "raw_sha256": "a82fc1b88643e1e0d4d2158d8dc5abccad925778154af7049993f7cc9daab24c",
+      "pages": 346
+    },
+    {
+      "name": "hyrimoz",
+      "raw_sha256": "06a3988fc68121dadf75f62129a0040269c2aaf496d95eebcd0eb4ce3ec02676",
+      "pages": 357
+    },
+    {
+      "name": "mimpara",
+      "raw_sha256": "dfa837f53a90c45db110a87ec67b6ca6ad9d96811e10586de5435ff82a2a5264",
+      "pages": 1
+    },
+    {
+      "name": "ytracis",
+      "raw_sha256": "8123b33241b10dbfcb4629bb3467aa1429670b294228dd092db39f98319cf5ff",
+      "pages": 19
+    },
+    {
+      "name": "medis22-q1",
+      "raw_sha256": "6630fa8d55abde42287c79d99ed129150cc1da435be3632fbdb7594e663a77fd",
+      "pages": 27
+    },
+    {
+      "name": "medis22-q2",
+      "raw_sha256": "21d90127b4cc2378f06f20468a873f33ae07d3d9749b1c6466fae3648812dccb",
+      "pages": 43
+    }
+  ]
+}

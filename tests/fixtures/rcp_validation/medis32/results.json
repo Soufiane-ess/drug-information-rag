@@ -1,0 +1,84 @@
+{
+  "documents": [
+    {
+      "name": "tevagrastim",
+      "pages": 70,
+      "characters": 145233,
+      "superscript_spans": 76,
+      "images": 13,
+      "excluded": 0,
+      "status": "technical_success",
+      "diagnostics": 0
+    },
+    {
+      "name": "trisenox",
+      "pages": 43,
+      "characters": 96204,
+      "superscript_spans": 56,
+      "images": 1,
+      "excluded": 0,
+      "status": "technical_success",
+      "diagnostics": 0
+    },
+    {
+      "name": "tremfya",
+      "pages": 346,
+      "characters": 770811,
+      "superscript_spans": 1349,
+      "images": 7504,
+      "excluded": 0,
+      "status": "technical_success",
+      "diagnostics": 0
+    },
+    {
+      "name": "hyrimoz",
+      "pages": 357,
+      "characters": 795783,
+      "superscript_spans": 303,
+      "images": 115,
+      "excluded": 0,
+      "status": "technical_success",
+      "diagnostics": 0
+    },
+    {
+      "name": "mimpara",
+      "pages": 1,
+      "characters": 1759,
+      "superscript_spans": 0,
+      "images": 0,
+      "excluded": 0,
+      "status": "technical_success",
+      "diagnostics": 0
+    },
+    {
+      "name": "ytracis",
+      "pages": 19,
+      "characters": 27095,
+      "superscript_spans": 33,
+      "images": 0,
+      "excluded": 66,
+      "status": "warning",
+      "diagnostics": 3
+    },
+    {
+      "name": "medis22-q1",
+      "pages": 27,
+      "characters": 47108,
+      "superscript_spans": 16,
+      "images": 0,
+      "excluded": 0,
+      "status": "technical_success",
+      "diagnostics": 0
+    },
+    {
+      "name": "medis22-q2",
+      "pages": 43,
+      "characters": 92205,
+      "superscript_spans": 51,
+      "images": 0,
+      "excluded": 0,
+      "status": "technical_success",
+      "diagnostics": 0
+    }
+  ]
+}

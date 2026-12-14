@@ -1,0 +1,81 @@
+{
+  "raw_sha256": "a82fc1b88643e1e0d4d2158d8dc5abccad925778154af7049993f7cc9daab24c",
+  "tables": [
+    {
+      "page": 3,
+      "bbox": [
+        67,
+        94,
+        528,
+        229
+      ],
+      "section": "4.2",
+      "reviewer": "Technical extraction review",
+      "evidence": "Recorded rectangular region of the frozen PDF.",
+      "notes_complete": true
+    },
+    {
+      "page": 6,
+      "bbox": [
+        67,
+        359,
+        528,
+        612
+      ],
+      "section": "4.8",
+      "reviewer": "Technical extraction review",
+      "evidence": "Recorded rectangular region of the frozen PDF.",
+      "notes_complete": true
+    },
+    {
+      "page": 16,
+      "bbox": [
+        67,
+        50,
+        530,
+        174
+      ],
+      "section": "5.1",
+      "reviewer": "Technical extraction review",
+      "evidence": "Recorded rectangular region of the frozen PDF.",
+      "notes_complete": false
+    },
+    {
+      "page": 62,
+      "bbox": [
+        69,
+        55,
+        526,
+        289
+      ],
+      "section": "5.1",
+      "reviewer": "Technical extraction review",
+      "evidence": "Recorded rectangular region of the frozen PDF.",
+      "notes_complete": false
+    }
+  ],
+  "figures": [
+    {
+      "page": 13,
+      "bbox": [
+        65,
+        65,
+        530,
+        360
+      ],
+      "reviewer": "Technical extraction review",
+      "evidence": "Recorded rectangular region of the frozen PDF."
+    },
+    {
+      "page": 13,
+      "bbox": [
+        65,
+        443,
+        530,
+        762
+      ],
+      "reviewer": "Technical extraction review",
+      "evidence": "Recorded rectangular region of the frozen PDF."
+    }
+  ]
+}

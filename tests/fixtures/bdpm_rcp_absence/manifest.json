@@ -1,0 +1,32 @@
+[
+  {
+    "cis": "60120260",
+    "expected_reason": "BDPM_NO_RCP",
+    "raw_sha256": "96448870ed4064dee0cea882e480a37cdae10b20165510b7ead424c37396ad0d"
+  },
+  {
+    "cis": "61009850",
+    "expected_reason": "BDPM_NO_RCP",
+    "raw_sha256": "eb4c7a1cd4ceaab6dcf2f8b8a1375bbe1fd91f388b0143e8567a5468a05dcdb0"
+  },
+  {
+    "cis": "60619320",
+    "expected_reason": "BDPM_UNAVAILABLE",
+    "raw_sha256": "1eeee93657f03ba3c6095a9301eaa4063a9d057c794ce912598da5ccccff709b"
+  },
+  {
+    "cis": "60689692",
+    "expected_reason": "BDPM_UNAVAILABLE",
+    "raw_sha256": "1eeee93657f03ba3c6095a9301eaa4063a9d057c794ce912598da5ccccff709b"
+  },
+  {
+    "cis": "60988513",
+    "expected_reason": "BDPM_UNAVAILABLE",
+    "raw_sha256": "1eeee93657f03ba3c6095a9301eaa4063a9d057c794ce912598da5ccccff709b"
+  },
+  {
+    "cis": "61163909",
+    "expected_reason": "BDPM_UNAVAILABLE",
+    "raw_sha256": "1eeee93657f03ba3c6095a9301eaa4063a9d057c794ce912598da5ccccff709b"
+  }
+]
