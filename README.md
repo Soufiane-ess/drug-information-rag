@@ -1,5 +1,7 @@
 # Drug Information RAG
 
+[![Offline tests](https://github.com/Soufiane-ess/drug-information-rag/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Soufiane-ess/drug-information-rag/actions/workflows/ci.yml)
+
 ## Project Overview
 
 Drug Information RAG is an actively developed application commissioned by healthcare professionals. It links medicine names used in Morocco to active substances and prepares regulatory product information for a future retrieval and synthesis workflow. Clinical use will follow specialist validation.
@@ -100,7 +102,7 @@ python -m main
 
 ## Testing
 
-The default suite uses synthetic inputs and mocked providers. GitHub Actions is configured to run it without credentials. See [testing](docs/testing.md) for optional external dataset checks, Chromium regressions and the live LLM demo.
+The default suite uses synthetic inputs and mocked providers. GitHub Actions runs the suite with all nine Chromium rendering regressions enabled, using Playwright-managed Chromium Headless Shell. CI requires no credentials or private datasets. See [testing](docs/testing.md) for optional external dataset checks, Chromium regressions and the live LLM demo.
 
 ## Project Status and Roadmap
 

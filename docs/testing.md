@@ -28,8 +28,18 @@ The suite uses standard-library unittest, HTTP mocks, temporary SQLite catalogs,
 
 ## Chromium tests
 
+GitHub Actions installs Chromium Headless Shell and its Linux dependencies through the pinned Playwright package. On pushes to `main` and pull requests, CI sets `MEDIS28_BROWSER_TESTS=1` for one discovery run that includes all nine browser regressions. Local discovery skips these tests by default.
+
+To reproduce CI on Ubuntu after installing the project, run:
+
 ```bash
-python -m playwright install chromium
+python -m playwright install --with-deps --only-shell chromium
+MEDIS28_BROWSER_TESTS=1 python -m unittest discover -s tests -v
+```
+
+For a focused browser run after installation, use:
+
+```bash
 MEDIS28_BROWSER_TESTS=1 python -m unittest tests.test_bdpm_rcp_html_render -v
 ```
 
